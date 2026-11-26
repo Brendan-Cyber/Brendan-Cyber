@@ -24,7 +24,7 @@ Interested in:
 - Docker
 
 
-#Certifications
+## Certifications
 
 - Google Cybersecurity certificate
 - 
