@@ -2,9 +2,9 @@
 
 # Brendan Agbebleo
 
-Computer Science Student
+Information Security Student at Bénin Institut de Formation et de Recherche en Informatique - Université d'Abomy-Calavi Benin (IFRI-UAC)
 
-Interested in:
+**Interested in**:
 - Linux System Administration
 - DevOps
 - Networking
@@ -16,12 +16,14 @@ Interested in:
 - Sysadmin Toolkit (Bash + Python)
 - Hyprland Dotfiles
 - Cybersecurity Labs
-
+- Small Company infrastructure
+  
 ## Currently Learning
 
 - Bash Scripting
 - Linux Administration
 - Docker
+- Github Actions
 
 
 ## Certifications
