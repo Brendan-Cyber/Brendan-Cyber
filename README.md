@@ -28,4 +28,5 @@ Aspiring DevSecOps Engineer
 ## Certifications
 
 - Google Cybersecurity certificate
-- 
+- Working towards github foundations certification
+- Working towards IBM cloud compution fundamentals certification
