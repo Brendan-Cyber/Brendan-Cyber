@@ -3,28 +3,27 @@
 # Brendan Agbebleo
 
 Information Security Student at Bénin Institut de Formation et de Recherche en Informatique - Université d'Abomy-Calavi Benin (IFRI-UAC)
+Aspiring DevSecOps Engineer
 
 **Interested in**:
 - Linux System Administration
 - DevOps
 - Networking
 - Cybersecurity
-- Automation
+- Automation 
 
 ## Current Projects
 
-- Sysadmin Toolkit (Bash + Python)
+- Automated Incident Response System
 - Hyprland Dotfiles
 - Cybersecurity Labs
-- Small Company infrastructure
+- Backup And Disaster Recovery Plan
   
 ## Currently Learning
 
-- Bash Scripting
 - Linux Administration
-- Docker
-- Github Actions
-
+- CI/CD
+- Ansible
 
 ## Certifications
 
